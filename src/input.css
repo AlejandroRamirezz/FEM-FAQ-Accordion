@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+    --color-bg_color: #F1E5F6;
+
+    --spacing-128: 32rem;
+    --spacing-86: 22rem;
+}
+
+#bg_image {
+  background-image: url('../assets/images/background-pattern-mobile.svg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top -90px;
+}
+
+@media (min-width: 768px) {
+  #bg_image {
+    background-image: url('../assets/images/background-pattern-desktop.svg');
+    background-position: center;
+  }
+}
+
+@layer components {
+  .accordion-tab {
+    @apply border-t border-gray-400 cursor-pointer overflow-hidden;
+  }
+  .accordion-item-header {
+    @apply flex items-center justify-between py-4 cursor-pointer;
+  }
+  .accordion-title {
+    @apply text-base flex-1 pr-4;
+  }
+  .accordion-content {
+    @apply text-left max-h-0 overflow-hidden transition-all duration-300 ease-in-out;
+  }
+}
+
+
+
+

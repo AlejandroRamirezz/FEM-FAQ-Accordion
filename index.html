@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./dist/output.css" rel="stylesheet">
+    <!-- Command to start watch and keep all the bacground processes running, run it every time you start work -->
+     <!-- npx @tailwindcss/cli -i ./src/input.css -o ./dist/output.css --watch -->
+      <script></script>
+    <title>FAQ Accordion</title>
+</head> 
+<body>
+   <section id="bg_image" class="h-48"></section>
+   <section id="main" class="bg-bg_color relative h-screen">
+    <!-- main contaienr -->
+     <div class="relative container mx-auto">
+        <!-- card flex contianer -->
+         <div class="absolute left-1/2 -top-20 -translate-x-1/2
+              flex flex-col justify-start items-center 
+              bg-white rounded-xl w-86 shadow-xl pb-4 md:w-128">
+            <!-- Title and logo -->
+            <div class="flex items-center justify-start space-x-6 h-12 self-start px-8 py-12">
+                <!-- Logo -->
+                <img src="assets/images/icon-star.svg" alt="" class="h-8 w-8">
+                <!-- Title -->
+                 <h1 class="text-4xl font-bold md:text-5xl ">FAQs</h1>
+            </div>
+            <!-- Main question and minus sign -->
+             <div class="flex items-center justify-between px-8 w-full">
+                <!-- Question -->
+                 <p class="text-md text-gray-800 font-bold w-56 md:w-full">
+                    What is Frontend Mentor, and how will it help me?
+                 </p>
+                 <img src="assets/images/icon-minus.svg" alt="" class="h-8 w-8">
+             </div>
+            <!-- paragraph -->
+             <div class="mx-auto text-left my-8 px-8">
+                <p class="text-gray-400 text-sm">
+                    Frontend Mentor offers realistic coding challenges to help developers improve their frontend coding skills with projects in HTML, CSS, and JavaScript. It’s suitable for all levels and ideal for portfolio building.
+                </p>
+             </div>
+           <!-- Tabs container -->
+             <div class="flex flex-col  px-8 mx-auto w-full">
+                <!-- Tab 1 -->
+                 <div class="accordion-tab group" tabindex='0'>
+                    <!-- header -->
+                     <div class="accordion-item-header">
+                         <!-- Title -->
+                         <h3 class="accordion-title font-bold group-hover:text-purple-600 ">Is Frontend Mentor free?</h3>
+                         <!-- Logo container -->
+                         <div class="h-8 w-8 bg-[url('../assets/images/icon-plus.svg')] group-focus:bg-[url('../assets/images/icon-minus.svg')] transition-all duration-300 ease"></div>
+                     </div>
+                     <div class="text-left max-h-0 overflow-hidden transition-all duration-300 ease-in-out group-focus:max-h-screen ">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt, temporibus.</div>
+                </div>
+                <!-- Tab 2 -->
+                 <div class="accordion-tab group" tabindex='0'>
+                    <!-- header -->
+                     <div class="accordion-item-header">
+                         <!-- Title -->
+                         <h3 class="accordion-title font-bold group-hover:text-purple-600 ">Can I use Frontend Mentor projects in my portfolio?</h3>
+                         <!-- Logo container -->
+                         <div class="h-8 w-8 bg-[url('../assets/images/icon-plus.svg')] group-focus:bg-[url('../assets/images/icon-minus.svg')] transition-all duration-300 ease"></div>
+                     </div>
+                     <div class="text-left max-h-0 overflow-hidden transition-all duration-300 ease-in-out group-focus:max-h-screen ">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt, temporibus.</div>
+                </div>
+                <!-- Tab 3 -->
+                 <div class="accordion-tab group" tabindex='0'>
+                    <!-- header -->
+                     <div class="accordion-item-header">
+                         <!-- Title -->
+                         <h3 class="accordion-title font-bold group-hover:text-purple-600 ">How can I get help if im stuck on a challenge?</h3>
+                         <!-- Logo container -->
+                         <div class="h-8 w-8 bg-[url('../assets/images/icon-plus.svg')] group-focus:bg-[url('../assets/images/icon-minus.svg')] transition-all duration-300 ease"></div>
+                     </div>
+                     <div class="text-left max-h-0 overflow-hidden transition-all duration-300 ease-in-out group-focus:max-h-screen ">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt, temporibus.</div>
+                </div>
+                
+             </div>
+         </div> 
+         </div>
+     </div>
+   </section>
+</body>
+</html>
